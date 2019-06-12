@@ -34,17 +34,15 @@ And Update function will call after fetch the results from server.
 Examples with definition
 
 Post Method Examples
-
-data-api = post @Model.HistoryURL:Results as DiagnosisHistory
 ***
-
+data-api = post @Model.HistoryURL:Results as DiagnosisHistory
 definition:method serverpath     :Json Field data-bind ViewModel Name     
-
+***
 data-api = post @Model.HistoryURL:DiagnosisHistory
 definition:method serverpath     :data-bind ViewModel Name     
-
+***
 Get Method Examples
-
+***
 data-api = get @Model.HistoryURL:DiagnosisHistory
 definition:method serverpath     :data-bind ViewModel Name   
-
+***

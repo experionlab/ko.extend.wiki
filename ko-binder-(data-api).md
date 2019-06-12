@@ -1,12 +1,13 @@
 data-api is and attribute which helps you to fetch json data from serverside and it will automatically bind data in html with the support of knockout js.
 
 eg:
-`<div class="section-box-body" data-api="post @Model.HistoryURL:DiagnosisHistory" data-apiparameters="model.ClientId as ClientID,#diagnosisId as DiagnosisId"> 
-<span class="box-sub-title mt-20" data-bind="text:DiagnosisHistory().DiagnosisName"></span>
-   <div class="repeat" data-bind="foreach:DiagnosisHistory().Results()">
-      <span data-bind="text:Year"></span>
- </div>
- </div>`
+
+`<div class="section-box-body" data-api="post @Model.HistoryURL:DiagnosisHistory" data-apiparameters="model.ClientId as ClientID,#diagnosisId as DiagnosisId"> `
+`<span class="box-sub-title mt-20" data-bind="text:DiagnosisHistory().DiagnosisName"></span>`
+   `<div class="repeat" data-bind="foreach:DiagnosisHistory().Results()">`
+      `<span data-bind="text:Year"></span>`
+ `</div>`
+ `</div>`
 
 Take a look at this code.. data-api helps us to remove redundant model initializing and $.ajax calling functions.
 Here data-apiparameters will help you to add server model values. ko.binder will automatically create a model with the parameters you given in data-apiparameters attribute.

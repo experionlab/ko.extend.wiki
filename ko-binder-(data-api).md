@@ -36,6 +36,8 @@ Examples with definition
 Post Method Examples
 
 data-api = post @Model.HistoryURL:Results as DiagnosisHistory
+***
+
 definition:method serverpath     :Json Field data-bind ViewModel Name     
 
 data-api = post @Model.HistoryURL:DiagnosisHistory

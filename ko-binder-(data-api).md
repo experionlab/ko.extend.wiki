@@ -35,14 +35,14 @@ Examples with definition
 
 Post Method Examples
 ***
-`data-api = post @Model.HistoryURL:Results as DiagnosisHistory`
+`data-api = post @Model.HistoryURL:Results as DiagnosisHistory`<br/>
 `definition:method serverpath     :Json Field data-bind ViewModel Name     `
 ***
-`data-api = post @Model.HistoryURL:DiagnosisHistory`
+`data-api = post @Model.HistoryURL:DiagnosisHistory`<br/>
 `definition:method serverpath     :data-bind ViewModel Name  `   
 ***
 Get Method Examples
 ***
-`data-api = get @Model.HistoryURL:DiagnosisHistory`
+`data-api = get @Model.HistoryURL:DiagnosisHistory`<br/>
 `definition:method serverpath     :data-bind ViewModel Name   `
 ***
